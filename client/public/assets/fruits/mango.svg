@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFBEB"/><stop offset="100%" stop-color="#FEF3C7"/></linearGradient>
+    <linearGradient id="mango" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FB923C"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#EAB308"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="320" cy="60" r="70" fill="#FDE68A" opacity="0.45"/>
+  <path d="M210 65 C280 70, 295 160, 250 220 C215 262, 145 255, 130 205 C115 155, 145 60, 210 65 Z" fill="url(#mango)"/>
+  <path d="M208 65 C215 40, 240 32, 255 38 C242 52, 224 58, 208 65 Z" fill="#15803D"/>
+  <ellipse cx="178" cy="130" rx="18" ry="38" transform="rotate(-20 178 130)" fill="#FEF3C7" opacity="0.35"/>
+</svg>
